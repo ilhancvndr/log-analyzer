@@ -1,0 +1,69 @@
+Kurallar:
+  - id: SSH_FAILED_PASSWORD
+    Kaynak: auth
+    Olay: "Failed password"
+    Derece: yüksek
+    Etiketler:
+      - ssh
+      - auth
+      - bruteforce
+
+  - id: SSH_INVALID_USER
+    Kaynak: auth
+    Olay: "Invalid user"
+    Derece: orta
+    Etiketler:
+      - ssh
+      - auth
+
+  - id: SSH_CONNECTION_CLOSED
+    Kaynak: auth
+    Olay: "Connection closed by"
+    Derece: düşük
+    Etiketler:
+      - ssh
+      - connection
+
+  - id: SUDO_FAILED
+    Kaynak: auth
+    Olay: "authentication failure"
+    Derece: yüksek
+    Etiketler:
+      - sudo
+      - privilege
+      - auth
+
+  - id: GENERIC_ERROR
+    Kaynak: any
+    Olay: "error"
+    Derece: düşük
+    Etiketler:
+      - system
+      - error
+
+  - id: NGINX_404
+    Kaynak: nginx
+    Olay: " 404 "
+    Derece: düşük
+    Etiketler:
+      - nginx
+      - web
+      - 404
+
+  - id: NGINX_500
+    Kaynak: nginx
+    Olay: " 500 "
+    Derece: yüksek
+    Etiketler:
+      - nginx
+      - web
+      - server_error
+
+  - id: UFW_BLOCK
+    Kaynak: ufw
+    Olay: "BLOCK"
+    Derece: orta
+    Etiketler:
+      - firewall
+      - ufw
+      - network
